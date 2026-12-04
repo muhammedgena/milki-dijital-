@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Milki Digital — a growing collection of digital products, apps and websites.">
+<meta name="theme-color" content="#101b35">
+<title>Milki Digital | Apps & Websites</title>
+<style>
+:root{--navy:#101b35;--blue:#2563eb;--gold:#f5b942;--ink:#182238;--muted:#64748b;--paper:#f5f7fb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(135deg,#101b35,#1e3a70);color:white;padding:22px max(5vw,20px) 88px}
+nav{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:18px}.brand{font-weight:850;letter-spacing:.08em;font-size:1.15rem}.brand span{color:var(--gold)}
+select{border:1px solid #ffffff55;border-radius:10px;padding:10px 13px;background:#172b50;color:white;font:inherit}
+.hero{max-width:1120px;margin:70px auto 0}.eyebrow{color:var(--gold);font-weight:750;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.4rem,6vw,4.8rem);line-height:1.06;max-width:780px;margin:12px 0 18px}.hero p{max-width:650px;color:#dbe5f6;font-size:1.1rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 18px;border-radius:11px;text-decoration:none;font-weight:750}.primary{background:var(--gold);color:#17213a}.secondary{border:1px solid #ffffff70;color:white}
+main{max-width:1120px;margin:-42px auto 0;padding:0 20px 70px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat,.card,.about{background:white;border:1px solid #e7ebf2;border-radius:18px;box-shadow:0 8px 28px #1223440a}.stat{padding:20px}.stat strong{display:block;font-size:1.7rem;color:var(--blue)}.stat span{color:var(--muted);font-size:.92rem}
+section{margin-top:56px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:20px}h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:0}.section-head p{margin:5px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:22px;display:flex;flex-direction:column;min-height:220px}.icon{width:48px;height:48px;border-radius:14px;background:#eaf0ff;display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}.card h3{margin:0 0 7px}.card p{color:var(--muted);margin:0 0 18px;flex:1}.card a{color:var(--blue);font-weight:750;text-decoration:none}.pending{font-size:.88rem;color:#8a6a24;font-weight:700}
+.about{padding:28px;display:grid;grid-template-columns:1.3fr 1fr;gap:25px}.about p{color:var(--muted)}.about strong{color:var(--ink)}
+footer{background:var(--navy);color:#dbe5f6;padding:28px 20px;text-align:center}footer p{margin:4px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.hero{margin-top:48px}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}header{padding-bottom:75px}.stat{padding:15px}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand">MILKI <span>DIGITAL</span></div>
+<select id="language" aria-label="Choose language"><option value="en">English</option><option value="om">Afaan Oromoo</option><option value="am">አማርኛ</option></select></nav>
+<div class="hero"><div class="eyebrow" data-i18n="eyebrow">DIGITAL PRODUCTS & SERVICES</div><h1 data-i18n="headline">Building useful digital experiences for everyone.</h1><p data-i18n="intro">Discover the Milki family of apps and websites — created to make everyday tasks simpler and more accessible.</p><div class="actions"><a class="btn primary" href="#apps" data-i18n="explore">Explore our products</a><a class="btn secondary" href="https://t.me/imala0423" target="_blank" rel="noopener" data-i18n="contact">Contact us</a></div></div>
+</header>
+<main>
+<div class="stats"><div class="stat"><strong>7</strong><span data-i18n="appsCount">Apps in the Milki family</span></div><div class="stat"><strong>7</strong><span data-i18n="sitesCount">Websites in the Milki family</span></div><div class="stat"><strong>3</strong><span data-i18n="languages">Languages supported on this site</span></div></div>
+<section id="apps"><div class="section-head"><div><h2 data-i18n="appsTitle">Our apps & platforms</h2><p data-i18n="appsIntro">A growing collection of practical digital services.</p></div></div><div class="grid">
+<article class="card"><div class="icon">🏡</div><h3>Milki Property</h3><p data-i18n="property">Property discovery and listings for homes, land and commercial spaces.</p><a href="https://milki-property.vercel.app/" target="_blank" rel="noopener" data-i18n="visit">Visit website ↗</a></article>
+<article class="card"><div class="icon">🛍️</div><h3>MILKISHOP</h3><p data-i18n="shop">A marketplace experience for discovering products and shopping.</p><a href="https://milki-marketplace-admin.vercel.app" target="_blank" rel="noopener" data-i18n="visit">Visit website ↗</a></article>
+<article class="card"><div class="icon">💼</div><h3>Milki Payroll</h3><p data-i18n="payroll">Tools for employee records and salary management.</p><a href="https://milki-payroll-service.vercel.app/" target="_blank" rel="noopener" data-i18n="visit">Visit website ↗</a></article>
+<article class="card"><div class="icon">🤝</div><h3>Milki Job Connect</h3><p data-i18n="jobs">A platform concept connecting job seekers and opportunities.</p><span class="pending" data-i18n="linkPending">Website link to be added</span></article>
+<article class="card"><div class="icon">🍲</div><h3>Milki Food Delivery</h3><p data-i18n="food">A digital platform for food ordering and delivery.</p><span class="pending" data-i18n="linkPending">Website link to be added</span></article>
+<article class="card"><div class="icon">✈️</div><h3>Milki Telegram Bot</h3><p data-i18n="bot">Telegram-based tools and marketplace updates.</p><a href="https://t.me/imala0423" target="_blank" rel="noopener" data-i18n="openTelegram">Open Telegram ↗</a></article>
+<article class="card"><div class="icon">🤖</div><h3>HELLO AI</h3><p data-i18n="hello">An AI assistant experience designed for everyday use.</p><a href="https://muhammedgena.github.io/Hello-AI/" target="_blank" rel="noopener" data-i18n="visit">Visit website ↗</a></article>
+</div></section>
+<section><div class="about"><div><h2 data-i18n="aboutTitle">About Milki Digital</h2><p data-i18n="aboutText">Milki Digital brings together a family of apps and websites built to serve people, businesses and communities through accessible technology.</p></div><div><p><strong data-i18n="creatorLabel">Founder & Developer</strong><br>Mohammed Gena</p><p><strong data-i18n="reachLabel">Connect with us</strong><br><a href="https://t.me/imala0423">Telegram</a> · <a href="https://www.youtube.com/@imalajireenyaa-ilmanama">YouTube</a></p></div></div></section>
+</main>
+<footer><p><strong>MILKI DIGITAL</strong></p><p data-i18n="footer">Useful technology. Connected opportunities.</p><p>© <span id="year"></span> Milki Digital · Mohammed Gena</p></footer>
+<script>
+const translations={
+en:{eyebrow:"DIGITAL PRODUCTS & SERVICES",headline:"Building useful digital experiences for everyone.",intro:"Discover the Milki family of apps and websites — created to make everyday tasks simpler and more accessible.",explore:"Explore our products",contact:"Contact us",appsCount:"Apps in the Milki family",sitesCount:"Websites in the Milki family",languages:"Languages supported on this site",appsTitle:"Our apps & platforms",appsIntro:"A growing collection of practical digital services.",property:"Property discovery and listings for homes, land and commercial spaces.",shop:"A marketplace experience for discovering products and shopping.",payroll:"Tools for employee records and salary management.",jobs:"A platform connecting job seekers and opportunities.",food:"A digital platform for food ordering and delivery.",bot:"Telegram-based tools and marketplace updates.",hello:"An AI assistant experience designed for everyday use.",visit:"Visit website ↗",linkPending:"Website link to be added",openTelegram:"Open Telegram ↗",aboutTitle:"About Milki Digital",aboutText:"Milki Digital brings together a family of apps and websites built to serve people, businesses and communities through accessible technology.",creatorLabel:"Founder & Developer",reachLabel:"Connect with us",footer:"Useful technology. Connected opportunities."},
+om:{eyebrow:"OMISHAALEE FI TAJAAJILA DIJITAALAA",headline:"Nama hundaaf muuxannoo dijitaalaa faayidaa qabu ijaaruu.",intro:"Maatii appii fi marsariitii Milki ilaalaa — hojii guyyaa guyyaa salphisuuf kan hojjetaman.",explore:"Oomisha keenya ilaali",contact:"Nu qunnamaa",appsCount:"Appiiwwan maatii Milki",sitesCount:"Marsariitiiwwan maatii Milki",languages:"Afaanota marsariitichi deeggaru",appsTitle:"Appii fi tajaajiloota keenya",appsIntro:"Walitti qabama tajaajiloota dijitaalaa faayidaa qaban.",property:"Mana, lafa fi qabeenya daldalaa barbaaduu fi beeksisuuf.",shop:"Oomishaalee argachuu fi bitachuuf gabaa dijitaalaa.",payroll:"Galmee hojjettootaa fi bulchiinsa mindaatiif meeshaalee.",jobs:"Barbaaddota hojii fi carraa hojii wal qunnamsiisuuf.",food:"Nyaata ajajuu fi geejjibuuf waltajjii dijitaalaa.",bot:"Meeshaalee Telegram fi odeeffannoo gabaa.",hello:"Gargaaraa AI hojii guyyaa guyyaatiif qophaa'e.",visit:"Marsariitii daawwadhu ↗",linkPending:"Linkiin marsariitii ni dabalama",openTelegram:"Telegram bani ↗",aboutTitle:"Waa'ee Milki Digital",aboutText:"Milki Digital appii fi marsariitiiwwan namoota, dhaabbilee fi hawaasa tajaajilan teeknooloojii salphaan walitti qaba.",creatorLabel:"Hundeesessaa fi Misheessaa",reachLabel:"Nu qunnamaa",footer:"Teeknooloojii faayidaa qabu. Carraa walitti fidu."},
+am:{eyebrow:"ዲጂታል ምርቶች እና አገልግሎቶች",headline:"ለሁሉም ጠቃሚ የዲጂታል ተሞክሮዎችን መገንባት።",intro:"የሚልኪ መተግበሪያዎችን እና ድረ-ገጾችን ያግኙ — የዕለት ተዕለት ሥራዎችን ለማቅለል የተፈጠሩ።",explore:"ምርቶቻችንን ይመልከቱ",contact:"ያግኙን",appsCount:"በሚልኪ ቤተሰብ ውስጥ ያሉ መተግበሪያዎች",sitesCount:"በሚልኪ ቤተሰብ ውስጥ ያሉ ድረ-ገጾች",languages:"ይህ ድረ-ገጽ የሚደግፋቸው ቋንቋዎች",appsTitle:"መተግበሪያዎቻችን እና መድረኮቻችን",appsIntro:"በተግባር ላይ የሚውሉ ዲጂታል አገልግሎቶች ስብስብ።",property:"ቤቶችን፣ መሬትን እና የንግድ ቦታዎችን ለመፈለግና ለማስታወቅ።",shop:"ምርቶችን ለማግኘትና ለመግዛት የገበያ መድረክ።",payroll:"የሰራተኞች መዝገብና የደመወዝ አስተዳደር መሣሪያዎች።",jobs:"ሥራ ፈላጊዎችን ከሥራ ዕድሎች የሚያገናኝ መድረክ።",food:"ምግብ ለማዘዝና ለማድረስ የዲጂታል መድረክ።",bot:"የቴሌግራም መሣሪያዎችና የገበያ ዝመናዎች።",hello:"ለዕለት ተዕለት አጠቃቀም የተዘጋጀ AI ረዳት።",visit:"ድረ-ገጹን ይጎብኙ ↗",linkPending:"የድረ-ገጽ አገናኝ ይጨመራል",openTelegram:"ቴሌግራም ይክፈቱ ↗",aboutTitle:"ስለ ሚልኪ ዲጂታል",aboutText:"ሚልኪ ዲጂታል ሰዎችን፣ ንግዶችን እና ማህበረሰቦችን በቀላል ቴክኖሎጂ ለማገልገል የተዘጋጁ መተግበሪያዎችንና ድረ-ገጾችን ያጠቃልላል።",creatorLabel:"መስራች እና አበልፃጊ",reachLabel:"ያገናኙን",footer:"ጠቃሚ ቴክኖሎጂ። የተገናኙ ዕድሎች።"}
+};
+function setLanguage(lang){document.documentElement.lang=lang==="om"?"om":lang==="am"?"am":"en";document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.textContent=translations[lang][key]});}
+document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
